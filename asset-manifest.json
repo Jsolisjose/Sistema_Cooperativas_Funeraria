@@ -1,0 +1,40 @@
+{
+  "files": {
+    "main.css": "./static/css/main.e3840c99.css",
+    "main.js": "./static/js/main.24c81233.js",
+    "static/media/img2.jpg": "./static/media/img2.a3d98d719b3469d32634.jpg",
+    "static/media/fondo.jpg": "./static/media/fondo.82c4386ac7421a661417.jpg",
+    "static/media/img1.jpg": "./static/media/img1.fd3539d5adf0cf228315.jpg",
+    "static/media/labo.jpg": "./static/media/labo.452e3f1bbed8b260beaf.jpg",
+    "static/media/CONSULTAS MEDICAS.jpg": "./static/media/CONSULTAS MEDICAS.7f9044b11dd8e74167f0.jpg",
+    "static/media/img5.jpg": "./static/media/img5.c6ce29c3c25ee542182b.jpg",
+    "static/media/img4.jpg": "./static/media/img4.f49b8afb8deed6b5a260.jpg",
+    "static/media/balance.jpg": "./static/media/balance.14c1f8f6c763c1d6462b.jpg",
+    "static/media/CUENTAS.jpg": "./static/media/CUENTAS.4785642802e1e8a5a12d.jpg",
+    "static/media/AHORRO.jpg": "./static/media/AHORRO.3492c971d036e5fe1e6e.jpg",
+    "static/media/familia.jpg": "./static/media/familia.1eeed0e5e1c782376f2c.jpg",
+    "static/media/factura.jpg": "./static/media/factura.bd09a63f19c03f51c5d3.jpg",
+    "static/media/SYSTEMCOOP.jpg": "./static/media/SYSTEMCOOP.04639b8cfca63417ff59.jpg",
+    "static/media/asociado.jpg": "./static/media/asociado.0d52ff2c174c89a522fc.jpg",
+    "static/media/gente.jpg": "./static/media/gente.aa1e711edc1bc6d62940.jpg",
+    "static/media/figura.jpg": "./static/media/figura.d55db3b448aac37afdf4.jpg",
+    "static/media/planes.jpg": "./static/media/planes.042bbbdd32ad1eac4127.jpg",
+    "static/media/balance1.jpg": "./static/media/balance1.63c31aca15043b142c26.jpg",
+    "static/media/img6.jpg": "./static/media/img6.fae52249f02c33bed3ca.jpg",
+    "static/media/FUNERARIA.jpg": "./static/media/FUNERARIA.5e8822c7db70e2fa14df.jpg",
+    "static/media/balance2.jpg": "./static/media/balance2.16f5d3bd9014a2f94e7f.jpg",
+    "static/media/CONTABILIDAD.jpg": "./static/media/CONTABILIDAD.5e964deb6ad3854226e7.jpg",
+    "static/media/asientos.jpg": "./static/media/asientos.5e964deb6ad3854226e7.jpg",
+    "static/media/SALUD.jpg": "./static/media/SALUD.c41f352857558e8feb21.jpg",
+    "static/media/SALUD1.jpg": "./static/media/SALUD1.c41f352857558e8feb21.jpg",
+    "static/media/Logo.jpg": "./static/media/Logo.087645462bb6bdfd8dd9.jpg",
+    "static/media/SERVICIOS FUNERARIOS.jpg": "./static/media/SERVICIOS FUNERARIOS.d97f7c36185b4212e577.jpg",
+    "index.html": "./index.html",
+    "main.e3840c99.css.map": "./static/css/main.e3840c99.css.map",
+    "main.24c81233.js.map": "./static/js/main.24c81233.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e3840c99.css",
+    "static/js/main.24c81233.js"
+  ]
+}
